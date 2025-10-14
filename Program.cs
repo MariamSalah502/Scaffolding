@@ -246,7 +246,7 @@ namespace Scaffolding
 
             foreach (var item in ProductsSold)
             {
-                Console.WriteLine($"Product Name:{item.ProductName}, total quantity sold:{sum}");
+                Console.WriteLine($"Product Name:{item.ProductName}, total quantity sold:{item.sum}");
             }
 
         }
